@@ -7,7 +7,7 @@ export default function App() {
   const [loading, setLoading] = useState(false);
 
   // Unga PC Wi-Fi IP address inga podunga
-  const API_URL = 'https://synonyms-finder.onrender.com';
+  const API_URL = 'https://synonyms-finder.onrender.com/synonyms';
 
   const fetchSynonyms = async () => {
     if (!word.trim()) return;
